@@ -105,9 +105,9 @@
     "origem": "Celular Apple iPhone 14 Pro Max 256GB Esim Swap"
   },
   "iPhone 15 Pro Max": {
-    "arquivo": "fotos/iphone-15-pro-max.jpg",
-    "corPrincipal": false,
-    "origem": "Celular Apple iPhone 15 Pro Max 256GB ESIM CPO"
+    "arquivo": "fotos/iphone-15-pro-max.png",
+    "corPrincipal": true,
+    "url": "https://tecnostore.com.py/v2/wp-content/uploads/2026/11/Captura-15.png"
   },
   "iPhone 16 Pro": {
     "arquivo": "fotos/iphone-16-pro.jpg",
